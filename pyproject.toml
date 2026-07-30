@@ -1,7 +1,7 @@
 [tool.poetry]
 name = "test-poetry-source-config-conflict"
 version = "0.1.0"
-description = "OXDEV-77334: deprecated source-config error whose legacy-Poetry retry still hits a genuine transitive dependency conflict"
+description = "OXDEV-77334: deprecated source-config error whose legacy-Poetry retry still hits the card-shaped transitive dependency conflict"
 authors = ["Yael Bensaya"]
 
 [[tool.poetry.source]]
@@ -11,8 +11,8 @@ default = true
 
 [tool.poetry.dependencies]
 python = "^3.11"
-pyopenssl = "^23.0.0"
-snowflake-connector-python = "3.0.0"
+pyopenssl = "^25.1.0"
+cryptography = ">=41,<44"
 
 [build-system]
 requires = ["poetry-core>=1.0.0"]
